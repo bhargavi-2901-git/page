@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0%;
+    color:aliceblue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color:black;
+.nav{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+}
+.right a{
+    text-decoration: none;
+    font-weight: bold;
+}
+.right{
+    width: 70%;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    text-align: center;
+}
+.right button{
+background-color: #00ffbb;
+padding:16px;
+border-radius: 40px;
+color:black;
+}
+.left{
+    width: 30%;
+    margin: 0%;
+
+}
+.name{
+    font-size:  4rem;
+}
+.right a:hover{
+    color:#00ffbb ;
+    font-size: 1.05rem;
+
+}
+.content{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    margin-top:100px;
+}
+.content-l{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width:30%;
+}
+.content-l button{
+    width:200px;
+    background-color: #00ffbb;
+    padding:16px;
+    border-radius: 40px;
+    color:black;
+}
+.name2{
+    font: size 2.5rem; 
+    font-weight:bolder;
+    font-size: xx-large;
+}
+.role{
+    color:#00ffbb;
+    font-weight: 800px;
+}
+.content-r{
+width:70%;
+display: flex;
+justify-content: center;
+background-color:black;
+}
+.content-r img{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+
+}
